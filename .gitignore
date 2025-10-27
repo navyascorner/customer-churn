@@ -1,0 +1,28 @@
+#python ignores
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+*.log
+
+#virtual env
+.venv/
+.venv
+
+#ide
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+#env, data, etc
+.env
+
+data/
+*.csv
+
+app.py
+doc.md
