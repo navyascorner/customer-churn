@@ -1,0 +1,6 @@
+artifact_location: file:///Users/navyajain/Downloads/projects/churn-prediction/mlruns/494621820817841324
+creation_time: 1762207493252
+experiment_id: '494621820817841324'
+last_update_time: 1762207493252
+lifecycle_stage: active
+name: telco-churn-baseline

@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/navyajain/Downloads/projects/churn-prediction/mlruns/494621820817841324/4ae52100848444568b782c44d85b15b8/artifacts
+end_time: 1762207750970
+entry_point_name: ''
+experiment_id: '494621820817841324'
+lifecycle_stage: active
+run_id: 4ae52100848444568b782c44d85b15b8
+run_name: logistic_regression_baseline
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762207493330
+status: 3
+tags: []
+user_id: navyajain

@@ -17,12 +17,27 @@ build/
 .ipynb_checkpoints/
 .vscode/
 .idea/
+.DS_Store
 
 #env, data, etc
 .env
+*.json~
 
+#data
 data/
 *.csv
 
+#other files that i wanna hide
 app.py
 doc.md
+
+#mlflow
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Logs & caches
+logs/
+*.log
+.cache/
+__temp__/

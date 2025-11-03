@@ -1,0 +1,10 @@
+artifact_location: file:///Users/navyajain/Downloads/projects/churn-prediction/mlruns/494621820817841324/models/m-20bb1913a03143fbbd51c4d876bc4bbe/artifacts
+creation_timestamp: 1762207676731
+experiment_id: '494621820817841324'
+last_updated_timestamp: 1762207680077
+model_id: m-20bb1913a03143fbbd51c4d876bc4bbe
+model_type: null
+name: model
+source_run_id: 4ae52100848444568b782c44d85b15b8
+status: 2
+status_message: null

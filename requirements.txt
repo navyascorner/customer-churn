@@ -1,3 +1,5 @@
 ipykernel
 pandas
 dotenv
+scikit-learn
+mlflow
