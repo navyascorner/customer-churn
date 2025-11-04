@@ -3,3 +3,4 @@ pandas
 dotenv
 scikit-learn
 mlflow
+imblearn
