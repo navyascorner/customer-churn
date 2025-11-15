@@ -16,3 +16,6 @@ Predict customer churn based on historical demographic and service data.
 6. Experimentation is done using preprocessing pipelines with SMOTE, model pipelines for LogReg, XGBoost, LinearSVM, LightGBM and RandomForest with k-fold CV in `models.ipynb`.
 7. Each model is tracked with MLFlow.
 8. Retraining is done with the best model on entire training set and final metrics are generated with the test set.
+9. `src` folder is created with `config.py` for getting the paths, `data.py` for loading the data from the paths, `model.py` for pipeline and `train.py` for training.
+10. This is all called from cmd line using `Makefile` for better reproducibility and easier deployment.
+11. Tests are added for config, data and pipeline and are tested using `pytest`.
