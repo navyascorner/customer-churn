@@ -4,3 +4,4 @@ dotenv
 scikit-learn
 mlflow
 imblearn
+libomp #brew install lipomp to avoid xgboost error etc
